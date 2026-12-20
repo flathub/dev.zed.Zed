@@ -2,7 +2,9 @@
 <component type="desktop-application">
   <id>dev.zed.Zed</id>
   <name>Zed</name>
+  <name xml:lang="uz">Zed</name>
   <summary>High-performance code editor</summary>
+  <summary xml:lang="uz">Yuqori unumdor kod muharriri</summary>
   <developer id="dev.zed">
     <name translate="no">Zed Industries, Inc.</name>
   </developer>
@@ -10,12 +12,18 @@
     <p>
       Productive coding starts with a tool that stays out of your way. Zed blends the power of an IDE with the speed of a lightweight editor for productivity you can feel under your fingertips.
     </p>
+    <p xml:lang="uz">Samarali dasturlaş iş jarayoniga xalaqit bermaydigan vositadan boşlanadi. Zed — IDE quvvati hamda yengil matn muharririning tezkorligini özida mujassam etgan bölib, u sizga barmoqlaringiz uçidayoq seziladigan samaradorlikni taqdim etadi.</p>
     <p>Features:</p>
+    <p xml:lang="uz">Xususiyatlar:</p>
     <ul>
       <li>Performance: Efficiently uses every CPU core and your GPU for instant startup, quick file loading, and responsive keystrokes.</li>
+      <li xml:lang="uz">Performans: Tez işga tuşiş, fayllarni tez yuklaş va tugma bosişlarga tez javob berişni ta’minlaş uçun har bir protsessor yadrosi hamda grafik protsessordan (GPU) samarali foydalanadi.</li>
       <li>Language-aware: Maintains a syntax tree for precise highlighting, and auto-indent, with LSP support for autocompletion and refactoring.</li>
+      <li xml:lang="uz">Tilni tuşunadi: kodni rangli körsatiş va avtomatik indentatsiya uçun sintaksis daraxtini yuritadi; şuningdek, avtomatik kodni töldiriş va kodni qayta işlaş (refactoring) imkoniyatlarini taqdim etuvçi LSPʼni qöllab-quvvatlaydi.</li>
       <li>Collaboration: Real-time editing and navigation for multiple developers in a shared workspace.</li>
+      <li xml:lang="uz">Birga işlaş: Umumiy iş muhitida bir neçta dasturçi tomonidan real vaqt rejimida tahrirlaş va navigatsiya qiliş.</li>
       <li>AI Integration: Integrates GitHub Copilot and GPT-4 for natural language code generation.</li>
+      <li xml:lang="uz">Sunʼiy intellekt integratsiyasi: kod yaratiş uçun GitHub Copilot va GPT-4 ni integratsiya qiladi.</li>
     </ul>
   </description>
   <launchable type="desktop-id">dev.zed.Zed.desktop</launchable>
@@ -27,22 +35,27 @@
   <screenshots>
     <screenshot type="default">
       <caption>Zed with a large project open, showing language server and gitblame support</caption>
+      <caption xml:lang="uz">Katta loyiha oçilgan holatdagi Zed; unda til serveri va Git blame funksiyalari körsatilgan</caption>
       <image>https://zed.dev/img/flatpak/flatpak-1.png</image>
     </screenshot>
     <screenshot>
       <caption>Zed with a file open and a channel message thread in the right sidebar</caption>
+      <caption xml:lang="uz">Fayl oçilgan holdagi Zed, öng yon panelda kanal xabarlari</caption>
       <image>https://zed.dev/img/flatpak/flatpak-2.png</image>
     </screenshot>
     <screenshot>
       <caption>Example of a channel's shared document</caption>
+      <caption xml:lang="uz">Kanalning ulaşilgan hujjati namunasi</caption>
       <image>https://zed.dev/img/flatpak/flatpak-3.png</image>
     </screenshot>
     <screenshot>
       <caption>Zed's extension list</caption>
+      <caption xml:lang="uz">Zedʼning kengaytmalar röyxati</caption>
       <image>https://zed.dev/img/flatpak/flatpak-4.png</image>
     </screenshot>
     <screenshot>
       <caption>Theme switcher UI and example theme</caption>
+      <caption xml:lang="uz">Temani almaştiriş interfeysi va namunaviy tema</caption>
       <image>https://zed.dev/img/flatpak/flatpak-5.png</image>
     </screenshot>
   </screenshots>
@@ -51,6 +64,7 @@
     <category>Utility</category>
   </categories>
   <developer_name>Zed Industries, Inc.</developer_name>
+  <developer_name xml:lang="uz">Zed Industries, Inc.</developer_name>
   <url type="homepage">https://zed.dev</url>
   <url type="bugtracker">https://github.com/zed-industries/zed/issues</url>
   <url type="faq">https://zed.dev/faq</url>
