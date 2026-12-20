@@ -40,18 +40,22 @@
     </screenshot>
     <screenshot>
       <caption>Zed with a file open and a channel message thread in the right sidebar</caption>
+      <caption xml:lang="uz">Fayl oçilgan holdagi Zed, öng yon panelda kanal xabarlari</caption>
       <image>https://zed.dev/img/flatpak/flatpak-2.png</image>
     </screenshot>
     <screenshot>
       <caption>Example of a channel's shared document</caption>
+      <caption xml:lang="uz">Kanalning ulaşilgan hujjati namunasi</caption>
       <image>https://zed.dev/img/flatpak/flatpak-3.png</image>
     </screenshot>
     <screenshot>
       <caption>Zed's extension list</caption>
+      <caption xml:lang="uz">Zedʼning kengaytmalar röyxati</caption>
       <image>https://zed.dev/img/flatpak/flatpak-4.png</image>
     </screenshot>
     <screenshot>
       <caption>Theme switcher UI and example theme</caption>
+      <caption xml:lang="uz">Temani almaştiriş interfeysi va namunaviy tema</caption>
       <image>https://zed.dev/img/flatpak/flatpak-5.png</image>
     </screenshot>
   </screenshots>
